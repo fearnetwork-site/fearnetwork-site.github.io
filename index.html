@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="FEAR Network – Dein Minecraft-Netzwerk.">
+  <title>FEAR Network | Minecraft Network</title>
+  <style>
+    :root{--red:#e32636;--red2:#a80f20;--bg:#08090c;--panel:#111318;--muted:#a5a7ad;--white:#f5f5f7}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:rgba(8,9,12,.9);backdrop-filter:blur(12px);border-bottom:1px solid #25252b}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:1000;font-size:25px;letter-spacing:3px}.brand span{color:var(--red)}
+    .links{display:flex;gap:26px;color:#d0d0d4;font-size:14px}.links a:hover{color:#ff5260}
+    .hero{min-height:660px;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 70%,rgba(180,10,30,.28),transparent 55%),linear-gradient(180deg,#0b0c10,#08090c)}
+    .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 49.8%,rgba(255,255,255,.025) 50%,transparent 50.2%),linear-gradient(0deg,transparent 49.8%,rgba(255,255,255,.025) 50%,transparent 50.2%);background-size:70px 70px;mask-image:linear-gradient(to bottom,transparent,#000 35%,transparent)}
+    .hero-content{position:relative;padding:80px 0}.eyebrow{color:#ff5966;text-transform:uppercase;letter-spacing:5px;font-weight:800;font-size:12px}
+    h1{font-size:clamp(58px,11vw,112px);line-height:.95;margin:20px 0 16px;font-weight:1000;letter-spacing:4px;text-shadow:0 8px 45px #a20d24}
+    h1 span{color:var(--red)}.subtitle{font-size:clamp(16px,2.4vw,21px);color:#c3c4ca;margin:0 auto 34px;max-width:620px;line-height:1.6}
+    .buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}.btn{padding:15px 23px;border-radius:6px;font-weight:800;font-size:14px;letter-spacing:.4px;border:1px solid #414149;transition:.2s}
+    .primary{background:var(--red);border-color:var(--red)}.primary:hover{background:#ff3548;transform:translateY(-2px)}.secondary:hover{border-color:var(--red);color:#ff6672}
+    .ipbox{display:inline-flex;align-items:center;gap:14px;margin-top:44px;padding:13px 17px;background:#111318;border:1px solid #34343b;border-radius:8px;color:#d9d9df}
+    .ipbox small{display:block;color:#888b94;font-size:10px;letter-spacing:2px;text-align:left;margin-bottom:4px}.ip{font-weight:800;letter-spacing:1px}
+    .copy{background:#25262d;border:0;color:white;border-radius:5px;padding:10px 13px;cursor:pointer;font-weight:800}.copy:hover{background:var(--red)}
+    section{padding:88px 0}.section-title{text-align:center;font-size:34px;margin:0 0 12px}.section-title span{color:var(--red)}.section-desc{text-align:center;color:var(--muted);margin:0 auto 42px;max-width:600px;line-height:1.6}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,#15171d,#0f1014);border:1px solid #292a31;border-radius:10px;padding:28px;min-height:190px}
+    .icon{font-size:28px}.card h3{margin:18px 0 9px}.card p{color:var(--muted);line-height:1.6;font-size:14px;margin:0}
+    .join{background:linear-gradient(120deg,#260910,#101116 65%);border-top:1px solid #3a151d;border-bottom:1px solid #3a151d;text-align:center}
+    .join p{color:#c3c4ca;line-height:1.7;max-width:600px;margin:0 auto 28px}
+    footer{padding:28px 0;color:#858791;font-size:13px}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    @media(max-width:700px){.links{gap:12px;font-size:12px}.brand{font-size:20px}.cards{grid-template-columns:1fr}.hero{min-height:590px}.ipbox{max-width:100%}.ip{font-size:13px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#">FEAR<span>.</span></a>
+  <div class="links"><a href="#features">Netzwerk</a><a href="#join">Beitreten</a><a href="https://discord.gg/beSXaAqMv" target="_blank" rel="noopener">Discord</a></div>
+</nav></div></header>
+<main>
+  <section class="hero">
+    <div class="hero-content wrap">
+      <div class="eyebrow">Minecraft Network</div>
+      <h1>FEAR<span> NETWORK</span></h1>
+      <p class="subtitle">Dein Abenteuer. Deine Community. Dein Netzwerk.<br>Werde Teil von FEAR Network.</p>
+      <div class="buttons"><a class="btn primary" href="#join">JETZT BEITRETEN</a><a class="btn secondary" href="https://discord.gg/beSXaAqMv" target="_blank" rel="noopener">DISCORD ÖFFNEN</a></div>
+      <div class="ipbox"><div><small>SERVER-IP</small><div class="ip" id="serverIp">DEINE-SERVER-IP</div></div><button class="copy" onclick="copyIp()">KOPIEREN</button></div>
+    </div>
+  </section>
+  <section id="features"><div class="wrap">
+    <h2 class="section-title">WILLKOMMEN BEI <span>FEAR</span></h2>
+    <p class="section-desc">Erlebe Minecraft gemeinsam mit anderen Spielern. Entdecke unsere Spielmodi und werde Teil der Community.</p>
+    <div class="cards">
+      <article class="card"><div class="icon">⚔️</div><h3>Action & PvP</h3><p>Stell dich Herausforderungen und beweise dein Können in spannenden Kämpfen.</p></article>
+      <article class="card"><div class="icon">⛏️</div><h3>Minecraft erleben</h3><p>Entdecke die Welt, spiele mit Freunden und erschaffe deine eigenen Abenteuer.</p></article>
+      <article class="card"><div class="icon">🤝</div><h3>Community</h3><p>Triff andere Spieler, tausche dich aus und werde Teil von FEAR Network.</p></article>
+    </div>
+  </div></section>
+  <section class="join" id="join"><div class="wrap">
+    <div class="eyebrow">Werde Teil davon</div><h2 class="section-title">BEREIT FÜR <span>FEAR?</span></h2>
+    <p>Kopiere die Server-IP und tritt Minecraft bei. Für Neuigkeiten, Fragen und Community-Events findest du uns auf Discord.</p>
+    <div class="buttons"><button class="btn primary" onclick="copyIp()">SERVER-IP KOPIEREN</button><a class="btn secondary" href="https://discord.gg/beSXaAqMv" target="_blank" rel="noopener">ZUM DISCORD</a></div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> FEAR Network</span><span>Fear the Name. Join the Network.</span></div></footer>
+<script>
+  // Trage hier deine echte Minecraft-Server-IP und deinen Discord-Einladungslink ein.
+  const SERVER_IP = "fearsmp3609.falix.gg";
+  document.getElementById("serverIp").textContent = SERVER_IP;
+  document.getElementById("year").textContent = new Date().getFullYear();
+  function copyIp(){
+    navigator.clipboard.writeText(SERVER_IP).then(()=>alert("Server-IP kopiert!")).catch(()=>alert("Server-IP: "+SERVER_IP));
+  }
+</script>
+</body>
+</html>
